@@ -1,0 +1,25 @@
+ENG101|English Language I|5
+PR101|Communication Skills|5
+MATH101|Mathematics I|5
+PHYS101|Physics I|5
+IE101|Introduction to Engineering|5
+CE102|Introduction to Programming|5
+MATH102|Mathematics II|5
+PHYS102|Physics II|5
+ENG102|English Language II|5
+MATH204|Discrete Mathematics|6
+MATH201|Linear Algebra|5
+EE202|Circuit Theory I|5
+CE201|Advanced Programming|5
+CE302|Data Structures|6
+CE202|Algorithms|6
+STA201|Probability and Statistics|5
+MATH203|Mathematical Modeling|5
+CE301|Object Oriented Programming|6
+CE305|Database Design and Management|6
+CE308|Data Mining|4
+CE407|Software Engineering|4
+CE304|Operating Systems|6
+CE409|Formal Languages and Automata|4
+CE401|Data Communications and Networks|6
+CE490|Project I|6
